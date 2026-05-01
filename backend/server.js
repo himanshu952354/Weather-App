@@ -8,7 +8,7 @@ app.use(cors());
 
 
 app.get("/weather",async(req,res)=>{
-    const city=req.query.city;  //reading from http://localhost:5173/?city=madhubani from frontend
+    const city=req.query.city;  //reading from http://localhost:5173/?city=madhubani from frontendddddddd
     if(!city) return res.status(400).json({error : "City is required"});
     try{
     const response = await axios.get(
